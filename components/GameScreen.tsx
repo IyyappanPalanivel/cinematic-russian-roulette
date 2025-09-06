@@ -39,11 +39,18 @@ const GameScreen: React.FC<GameScreenProps> = ({ players, currentPlayer, message
   const isAnyPlayerSelected = !!currentPlayer;
 
   return (
-    <div className="w-full h-full flex flex-col items-center justify-center p-4 animate-fade-in">
+    <div className="w-full h-full flex flex-col items-center justify-center px-4 pt-16 pb-8 animate-fade-in">
       <div className="flex-grow w-full relative flex items-center justify-center">
         {/* Table Asset */}
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 pointer-events-none">
             {renderTable()}
+        </div>
+        
+        {/* Centered Message */}
+        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-10 w-full max-w-md">
+          <p className="font-cinzel text-xl md:text-2xl h-16 p-2 bg-black/40 backdrop-blur-md rounded-lg text-yellow-200 flex items-center justify-center shadow-lg text-center transition-opacity duration-300">
+            {message}
+          </p>
         </div>
 
         {/* Player circle */}
@@ -79,12 +86,6 @@ const GameScreen: React.FC<GameScreenProps> = ({ players, currentPlayer, message
             );
           })}
         </div>
-      </div>
-
-      <div className="w-full flex justify-center mt-8 z-10">
-        <p className="font-cinzel text-xl md:text-2xl h-16 w-full max-w-xl p-2 bg-black/30 backdrop-blur-sm rounded-lg text-yellow-200 flex items-center justify-center shadow-lg text-center">
-          {message}
-        </p>
       </div>
     </div>
   );
