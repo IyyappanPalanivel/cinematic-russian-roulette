@@ -1,0 +1,5 @@
+{
+  "name": "Cinematic Russian Roulette",
+  "description": "A dark, atmospheric, local multiplayer Russian Roulette game built with React and Tailwind CSS. Experience a cinematic pass-and-play Western/noir aesthetic with realistic revolver mechanics, smooth animations, and tension-building sound effects.",
+  "requestFramePermissions": []
+}
